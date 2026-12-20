@@ -5,6 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -57,9 +58,24 @@ private fun SakuraHome() {
                 contentAlignment = Alignment.Center
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(if (petals) "🌸  ☁️  🌸" else "☁️  🌷  ☁️", fontSize = 32.sp)
-                    Spacer(Modifier.height(16.dp))
-                    Text("Добро пожаловать!", color = Ink, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                    Box(
+                        Modifier.size(124.dp)
+                            .background(
+                                Brush.linearGradient(listOf(Color(0xFFFFBFD5), Color(0xFFFFEAF1))),
+                                CircleShape
+                            ),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text("👧🏻", fontSize = 76.sp)
+                        Text("🌸", Modifier.align(Alignment.TopEnd), fontSize = 25.sp)
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    Text("Сакура ждёт тебя!", color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    Text("Твоя спутница в мире Minecraft", color = Color(0xFF9D6078), fontSize = 13.sp)
+                    Spacer(Modifier.height(12.dp))
+                    Text(if (petals) "🌸  ☁️  🌸" else "☁️  🌷  ☁️", fontSize = 30.sp)
+                    Spacer(Modifier.height(12.dp))
+                    Text("Добро пожаловать!", color = Ink, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                     Text(
                         "Здесь появятся версии игры, профили и настройки запуска.",
                         color = Color(0xFF765464)
@@ -84,7 +100,7 @@ private fun SakuraHome() {
                 shape = RoundedCornerShape(18.dp)
             ) { Text("🌸  Настройки Sakura", color = Ink, fontWeight = FontWeight.SemiBold) }
             Text(
-                "Прототип интерфейса • версия 0.2.0",
+                "Прототип интерфейса • версия 0.3.0",
                 Modifier.align(Alignment.CenterHorizontally),
                 color = Color(0xFF9D8290),
                 fontSize = 12.sp
