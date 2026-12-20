@@ -60,8 +60,8 @@ private fun SakuraHome() {
                 Modifier.fillMaxWidth().height(54.dp),
                 shape = RoundedCornerShape(18.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Rose)
-            ) { Text("Minecraft — скоро", color = Color.White, fontWeight = FontWeight.Bold) }
-            Text("Прототип интерфейса • 0.1.0", Modifier.align(Alignment.CenterHorizontally), color = Color(0xFF9D8290), fontSize = 12.sp)
+            ) { Text("Запуск игры — скоро", color = Color.White, fontWeight = FontWeight.Bold) }
+            Text("Прототип интерфейса • версия 0.1.0", Modifier.align(Alignment.CenterHorizontally), color = Color(0xFF9D8290), fontSize = 12.sp)
         }
     }
 }
