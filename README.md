@@ -15,6 +15,10 @@ This is the initial project scaffold and planning document. It is not yet a func
 - Configurable performance settings and compatible mod guidance.
 - Local skin collection, PNG import/export, and 3D preview.
 
+## Engine integration
+
+The selected Minecraft Java engine is [Amethyst-Android](https://github.com/AngelAuraMC/Amethyst-Android), but it has **not** been imported yet. The safe fork/import procedure, build command, licensing notes, and current blockers are documented in [`docs/UPSTREAM_IMPORT.md`](docs/UPSTREAM_IMPORT.md). See also [`docs/MINECRAFT_ENGINE_INTEGRATION.md`](docs/MINECRAFT_ENGINE_INTEGRATION.md).
+
 ## Roadmap
 
 1. Establish and verify a reproducible Android build.
